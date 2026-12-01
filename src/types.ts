@@ -1,0 +1,2 @@
+export type SubjectResult = { subject: string; report_1_score: number; report_2_score: number; change: number; linear_regression_prediction: number; random_forest_prediction: number; predicted_score: number; classification: string; feedback: string };
+export type Analysis = { academic_year: string; summary: { report_1_average: number; report_2_average: number; change: number; predicted_overall_score: number; classification: string; feedback: string }; subjects: SubjectResult[]; trend_report: string[]; model_note: string };

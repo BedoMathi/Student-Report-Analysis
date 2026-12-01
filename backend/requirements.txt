@@ -1,0 +1,11 @@
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.20
+scikit-learn==1.6.0
+numpy==2.2.0
+Pillow>=11.3,<13
+pytesseract==0.3.13
+PyMuPDF==1.25.1
+rapidfuzz>=3.14,<4
+ollama==0.4.5
+python-docx==1.1.2
